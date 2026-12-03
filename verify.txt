@@ -1,0 +1,12 @@
+matrices d=1: 125055
+matrices d=2: 564721
+matrices d=3: 348840
+matrices d=4: 9960
+m=11, successful 3/121, best 4
+m=17, successful 0/289, best 3
+m=101, successful 73/10201, best 4
+m=253, successful 634/64009, best 4
+m=557, successful 2854/310249, best 4
+m=2001, successful 37234/4004001, best 4
+prime: 99/100, odd 99/100, odd misses: 17
+composite: 32/100, odd 32/35, odd misses: 9 15 25

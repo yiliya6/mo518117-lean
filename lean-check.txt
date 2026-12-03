@@ -1,0 +1,14 @@
+Lean (version 4.23.0, x86_64-unknown-linux-gnu, commit 50aaf682e9b74ab92880292a25c68baa1cc81c87, Release)
+37df177aaa770670452312393d4e84aaad56e7b6
+'MO518117.scaled_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.even_has_weight_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.eleven_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.eleven_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.seventeen_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.odd_representative_iff_upper_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.av_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.tendsto_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.eventually_odd_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.eventually_odd_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.even_has_weight_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO518117.seventeen_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
